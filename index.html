@@ -94,6 +94,14 @@
     .disclaimer{background:#1a1a1a;color:#bbb;font-size:.8rem;padding:1.25rem 0;text-align:center;}
     @media(max-width:768px){section{padding:40px 0;} .feedback-item{width:220px;height:280px;} .counter{font-size:1.6rem;} .wa-btn{width:100%;justify-content:center;} h1{font-size:2rem!important;} h2{font-size:1.5rem!important;} }
     @media(prefers-reduced-motion:reduce){.feedback-track,.glow-pulse{animation:none;}}
+      @media(max-width:768px){
+      .has-float.py-5{padding-top:var(--pt,3rem)!important;padding-bottom:var(--pb,3rem)!important;}
+      .fl{left:var(--mx,var(--x));top:var(--my,var(--y));font-size:1.25rem;}
+      .fl.hide-m{display:none;}
+      .chip{font-size:.64rem;padding:.22rem .5rem;gap:.25rem;}
+      .av{--w:36px!important;}
+      .hero-tall{min-height:0;}
+    }
   </style>
 </head>
 <body>
@@ -102,35 +110,35 @@
 <div class="form-backdrop" id="formBackdrop"></div>
 
 <!-- HERO -->
-<section class="text-center py-5 has-float hero-tall" style="background:linear-gradient(135deg,var(--pure-white),var(--creamy-peach));">
+<section class="text-center py-5 has-float hero-tall" style="--pt:246px;--pb:200px;background:linear-gradient(135deg,var(--pure-white),var(--creamy-peach));">
 <div class="floaters" aria-hidden="true">
-  <span class="fl" style="--x:3%;--y:8%;--d:6s;--dl:0s;--s:2.2rem">🎀</span>
-  <span class="fl" style="--x:90%;--y:6%;--d:7s;--dl:1s;--s:2.4rem">🎀</span>
-  <span class="fl hide-m" style="--x:5%;--y:84%;--d:8s;--dl:2s;--s:1.8rem">🎀</span>
-  <span class="fl" style="--x:91%;--y:82%;--d:6.5s;--dl:0.5s;--s:2rem">🎀</span>
-  <span class="fl" style="--x:3%;--y:24%;--d:7s;--dl:0s;--s:1rem"><span class="chip">📈 Meta Ads</span></span>
-  <span class="fl" style="--x:78%;--y:20%;--d:8s;--dl:1.2s;--s:1rem"><span class="chip">🔎 Google Ads</span></span>
-  <span class="fl" style="--x:4%;--y:42%;--d:9s;--dl:0.6s;--s:1rem"><span class="chip">🌐 SEO</span></span>
-  <span class="fl" style="--x:80%;--y:40%;--d:7.5s;--dl:2s;--s:1rem"><span class="chip">🤖 AI Videos</span></span>
-  <span class="fl hide-m" style="--x:2%;--y:60%;--d:8s;--dl:1.5s;--s:1rem"><span class="chip">🎨 Canva</span></span>
-  <span class="fl hide-m" style="--x:78%;--y:58%;--d:7s;--dl:0.8s;--s:1rem"><span class="chip">🖌️ Graphic Design</span></span>
-  <span class="fl hide-m" style="--x:18%;--y:6%;--d:8.5s;--dl:0.3s;--s:1rem"><span class="chip">🎬 Video Editing</span></span>
-  <span class="fl hide-m" style="--x:66%;--y:5%;--d:7s;--dl:1.7s;--s:1rem"><span class="chip">✍️ Content Writing</span></span>
-  <span class="fl hide-m" style="--x:14%;--y:88%;--d:9s;--dl:1s;--s:1rem"><span class="chip">💻 Web Design</span></span>
-  <span class="fl hide-m" style="--x:64%;--y:90%;--d:7.5s;--dl:2.2s;--s:1rem"><span class="chip">📱 Social Media</span></span>
-  <span class="fl" style="--x:20%;--y:22%;--d:6s;--dl:0s;--s:1rem"><span class="av" style="--w:44.800000000000004px">🧕</span></span>
-  <span class="fl" style="--x:72%;--y:76%;--d:7s;--dl:1s;--s:1rem"><span class="av" style="--w:42.0px">👩‍🎓</span></span>
-  <span class="fl hide-m" style="--x:12%;--y:66%;--d:8s;--dl:0.5s;--s:1rem"><span class="av" style="--w:39.199999999999996px">👩</span></span>
-  <span class="fl hide-m" style="--x:84%;--y:60%;--d:6.5s;--dl:1.8s;--s:1rem"><span class="av" style="--w:42.0px">👩‍💻</span></span>
-  <span class="fl" style="--x:50%;--y:92%;--d:5s;--dl:0s;--s:1.5rem">✨</span>
-  <span class="fl" style="--x:40%;--y:1%;--d:8s;--dl:0.4s;--s:1rem"><span class="chip">🎞️ Reels Editing</span></span>
-  <span class="fl hide-m" style="--x:23%;--y:13%;--d:9s;--dl:1.1s;--s:1rem"><span class="chip">📺 YouTube</span></span>
-  <span class="fl hide-m" style="--x:70%;--y:13%;--d:7.5s;--dl:0.9s;--s:1rem"><span class="chip">🧠 ChatGPT &amp; AI Tools</span></span>
-  <span class="fl hide-m" style="--x:90%;--y:48%;--d:8.5s;--dl:1.6s;--s:1rem"><span class="chip">🎙️ Voice-over</span></span>
-  <span class="fl hide-m" style="--x:10%;--y:76%;--d:7s;--dl:0.2s;--s:1rem"><span class="chip">🖼️ Thumbnails</span></span>
-  <span class="fl hide-m" style="--x:74%;--y:86%;--d:9s;--dl:1.3s;--s:1rem"><span class="chip">💼 Freelancing</span></span>
-  <span class="fl hide-m" style="--x:36%;--y:92%;--d:8s;--dl:0.7s;--s:1rem"><span class="chip">📊 Instagram Growth</span></span>
-  <span class="fl" style="--x:14%;--y:47%;--d:7s;--dl:0.3s;--s:1rem"><span class="av" style="--w:61px">👩‍🍼</span></span>
+  <span class="fl" style="--x:3%;--y:8%;--d:6s;--dl:0s;--s:2.2rem;--mx:41%;--my:8px">🎀</span>
+  <span class="fl" style="--x:90%;--y:6%;--d:7s;--dl:1s;--s:2.4rem;--mx:86%;--my:8px">🎀</span>
+  <span class="fl" style="--x:5%;--y:84%;--d:8s;--dl:2s;--s:1.8rem;--mx:41%;--my:calc(100% - 46px)">🎀</span>
+  <span class="fl" style="--x:91%;--y:82%;--d:6.5s;--dl:0.5s;--s:2rem;--mx:86%;--my:calc(100% - 46px)">🎀</span>
+  <span class="fl" style="--x:3%;--y:24%;--d:7s;--dl:0s;--s:1rem;--mx:3%;--my:8px"><span class="chip">📈 Meta Ads</span></span>
+  <span class="fl" style="--x:78%;--y:20%;--d:8s;--dl:1.2s;--s:1rem;--mx:54%;--my:22px"><span class="chip">🔎 Google Ads</span></span>
+  <span class="fl" style="--x:4%;--y:42%;--d:9s;--dl:0.6s;--s:1rem;--mx:3%;--my:calc(100% - 46px)"><span class="chip">🌐 SEO</span></span>
+  <span class="fl" style="--x:80%;--y:40%;--d:7.5s;--dl:2s;--s:1rem;--mx:54%;--my:calc(100% - 32px)"><span class="chip">🤖 AI Videos</span></span>
+  <span class="fl" style="--x:2%;--y:60%;--d:8s;--dl:1.5s;--s:1rem;--mx:3%;--my:54px"><span class="chip">🎨 Canva</span></span>
+  <span class="fl" style="--x:78%;--y:58%;--d:7s;--dl:0.8s;--s:1rem;--mx:54%;--my:68px"><span class="chip">🖌️ Graphic Design</span></span>
+  <span class="fl" style="--x:18%;--y:6%;--d:8.5s;--dl:0.3s;--s:1rem;--mx:3%;--my:calc(100% - 92px)"><span class="chip">🎬 Video Editing</span></span>
+  <span class="fl" style="--x:66%;--y:5%;--d:7s;--dl:1.7s;--s:1rem;--mx:54%;--my:calc(100% - 78px)"><span class="chip">✍️ Content Writing</span></span>
+  <span class="fl" style="--x:14%;--y:88%;--d:9s;--dl:1s;--s:1rem;--mx:3%;--my:100px"><span class="chip">💻 Web Design</span></span>
+  <span class="fl" style="--x:64%;--y:90%;--d:7.5s;--dl:2.2s;--s:1rem;--mx:54%;--my:114px"><span class="chip">📱 Social Media</span></span>
+  <span class="fl" style="--x:20%;--y:22%;--d:6s;--dl:0s;--s:1rem;--mx:41%;--my:54px"><span class="av" style="--w:44.800000000000004px">🧕</span></span>
+  <span class="fl" style="--x:72%;--y:76%;--d:7s;--dl:1s;--s:1rem;--mx:86%;--my:54px"><span class="av" style="--w:42.0px">👩‍🎓</span></span>
+  <span class="fl" style="--x:12%;--y:66%;--d:8s;--dl:0.5s;--s:1rem;--mx:41%;--my:calc(100% - 92px)"><span class="av" style="--w:39.199999999999996px">👩</span></span>
+  <span class="fl" style="--x:84%;--y:60%;--d:6.5s;--dl:1.8s;--s:1rem;--mx:86%;--my:calc(100% - 92px)"><span class="av" style="--w:42.0px">👩‍💻</span></span>
+  <span class="fl" style="--x:50%;--y:92%;--d:5s;--dl:0s;--s:1.5rem;--mx:41%;--my:100px">✨</span>
+  <span class="fl" style="--x:40%;--y:1%;--d:8s;--dl:0.4s;--s:1rem;--mx:3%;--my:calc(100% - 138px)"><span class="chip">🎞️ Reels Editing</span></span>
+  <span class="fl" style="--x:23%;--y:13%;--d:9s;--dl:1.1s;--s:1rem;--mx:54%;--my:calc(100% - 124px)"><span class="chip">📺 YouTube</span></span>
+  <span class="fl" style="--x:70%;--y:13%;--d:7.5s;--dl:0.9s;--s:1rem;--mx:3%;--my:146px"><span class="chip">🧠 ChatGPT &amp; AI</span></span>
+  <span class="fl" style="--x:90%;--y:48%;--d:8.5s;--dl:1.6s;--s:1rem;--mx:54%;--my:160px"><span class="chip">🎙️ Voice-over</span></span>
+  <span class="fl" style="--x:10%;--y:76%;--d:7s;--dl:0.2s;--s:1rem;--mx:3%;--my:calc(100% - 184px)"><span class="chip">🖼️ Thumbnails</span></span>
+  <span class="fl" style="--x:74%;--y:86%;--d:9s;--dl:1.3s;--s:1rem;--mx:54%;--my:calc(100% - 170px)"><span class="chip">💼 Freelancing</span></span>
+  <span class="fl" style="--x:36%;--y:92%;--d:8s;--dl:0.7s;--s:1rem;--mx:3%;--my:192px"><span class="chip">📊 Instagram Growth</span></span>
+  <span class="fl" style="--x:14%;--y:47%;--d:7s;--dl:0.3s;--s:1rem;--mx:86%;--my:100px"><span class="av" style="--w:61px">👩‍🍼</span></span>
 </div>
   <div class="container">
     <span class="badge-custom glow-pulse mb-3">🚺 Women Only Community</span>
@@ -263,16 +271,16 @@
 </section>
 
 <!-- SKILLS -->
-<section class="py-5 bg-white has-float">
+<section class="py-5 bg-white has-float" style="--pt:62px;--pb:62px;">
   <div class="floaters" aria-hidden="true">
-  <span class="fl" style="--x:2%;--y:6%;--d:6s;--dl:0s;--s:2rem">🎀</span>
-  <span class="fl" style="--x:94%;--y:8%;--d:7s;--dl:1s;--s:2rem">🎀</span>
-  <span class="fl" style="--x:3%;--y:90%;--d:7s;--dl:0.4s;--s:1rem"><span class="av" style="--w:42.0px">🧕</span></span>
-  <span class="fl" style="--x:92%;--y:88%;--d:6s;--dl:1s;--s:1rem"><span class="av" style="--w:42.0px">👩‍🎓</span></span>
-  <span class="fl hide-m" style="--x:30%;--y:3%;--d:8s;--dl:0s;--s:1rem"><span class="chip">📈 Meta Ads</span></span>
-  <span class="fl hide-m" style="--x:60%;--y:92%;--d:8s;--dl:1s;--s:1rem"><span class="chip">🔎 Google Ads</span></span>
-  <span class="fl hide-m" style="--x:8%;--y:50%;--d:7s;--dl:0.7s;--s:1rem"><span class="chip">🤖 AI</span></span>
-  <span class="fl hide-m" style="--x:86%;--y:48%;--d:9s;--dl:1.4s;--s:1rem"><span class="chip">🌐 SEO</span></span>
+  <span class="fl" style="--x:2%;--y:6%;--d:6s;--dl:0s;--s:2rem;--mx:41%;--my:8px">🎀</span>
+  <span class="fl" style="--x:94%;--y:8%;--d:7s;--dl:1s;--s:2rem;--mx:86%;--my:8px">🎀</span>
+  <span class="fl" style="--x:3%;--y:90%;--d:7s;--dl:0.4s;--s:1rem;--mx:41%;--my:calc(100% - 46px)"><span class="av" style="--w:42.0px">🧕</span></span>
+  <span class="fl" style="--x:92%;--y:88%;--d:6s;--dl:1s;--s:1rem;--mx:86%;--my:calc(100% - 46px)"><span class="av" style="--w:42.0px">👩‍🎓</span></span>
+  <span class="fl" style="--x:30%;--y:3%;--d:8s;--dl:0s;--s:1rem;--mx:3%;--my:8px"><span class="chip">📈 Meta Ads</span></span>
+  <span class="fl" style="--x:60%;--y:92%;--d:8s;--dl:1s;--s:1rem;--mx:54%;--my:22px"><span class="chip">🔎 Google Ads</span></span>
+  <span class="fl" style="--x:8%;--y:50%;--d:7s;--dl:0.7s;--s:1rem;--mx:3%;--my:calc(100% - 46px)"><span class="chip">🤖 AI</span></span>
+  <span class="fl" style="--x:86%;--y:48%;--d:9s;--dl:1.4s;--s:1rem;--mx:54%;--my:calc(100% - 32px)"><span class="chip">🌐 SEO</span></span>
 </div>
   <div class="container">
     <h2 class="text-center display-6 fw-bold mb-2">Aap kaun si skills seekh sakti hain</h2>
@@ -302,16 +310,16 @@
 </section>
 
 <!-- SUPPORT & GUIDANCE -->
-<section id="support" class="py-5 has-float" style="background:linear-gradient(135deg,var(--pure-white),var(--creamy-peach));">
+<section id="support" class="py-5 has-float" style="--pt:62px;--pb:62px;background:linear-gradient(135deg,var(--pure-white),var(--creamy-peach));">
 <div class="floaters" aria-hidden="true">
-  <span class="fl" style="--x:2%;--y:5%;--d:6s;--dl:0s;--s:2rem">🎀</span>
-  <span class="fl" style="--x:93%;--y:6%;--d:7s;--dl:1s;--s:2rem">🎀</span>
-  <span class="fl" style="--x:3%;--y:86%;--d:7s;--dl:0.4s;--s:1rem"><span class="av" style="--w:61px">👩‍🍼</span></span>
-  <span class="fl" style="--x:92%;--y:84%;--d:6s;--dl:1s;--s:1rem"><span class="av" style="--w:44px">🧕</span></span>
-  <span class="fl hide-m" style="--x:8%;--y:40%;--d:8s;--dl:0.5s;--s:1rem"><span class="chip">🎞️ Video Editing</span></span>
-  <span class="fl hide-m" style="--x:84%;--y:38%;--d:7s;--dl:1.2s;--s:1rem"><span class="chip">🤖 AI Videos</span></span>
-  <span class="fl hide-m" style="--x:40%;--y:2%;--d:9s;--dl:0.8s;--s:1rem"><span class="chip">🎨 Canva</span></span>
-  <span class="fl hide-m" style="--x:60%;--y:95%;--d:8s;--dl:1.5s;--s:1rem"><span class="chip">🧠 AI Tools</span></span>
+  <span class="fl" style="--x:2%;--y:5%;--d:6s;--dl:0s;--s:2rem;--mx:41%;--my:8px">🎀</span>
+  <span class="fl" style="--x:93%;--y:6%;--d:7s;--dl:1s;--s:2rem;--mx:86%;--my:8px">🎀</span>
+  <span class="fl" style="--x:3%;--y:86%;--d:7s;--dl:0.4s;--s:1rem;--mx:41%;--my:calc(100% - 46px)"><span class="av" style="--w:61px">👩‍🍼</span></span>
+  <span class="fl" style="--x:92%;--y:84%;--d:6s;--dl:1s;--s:1rem;--mx:86%;--my:calc(100% - 46px)"><span class="av" style="--w:44px">🧕</span></span>
+  <span class="fl" style="--x:8%;--y:40%;--d:8s;--dl:0.5s;--s:1rem;--mx:3%;--my:8px"><span class="chip">🎞️ Video Editing</span></span>
+  <span class="fl" style="--x:84%;--y:38%;--d:7s;--dl:1.2s;--s:1rem;--mx:54%;--my:22px"><span class="chip">🤖 AI Videos</span></span>
+  <span class="fl" style="--x:40%;--y:2%;--d:9s;--dl:0.8s;--s:1rem;--mx:3%;--my:calc(100% - 46px)"><span class="chip">🎨 Canva</span></span>
+  <span class="fl" style="--x:60%;--y:95%;--d:8s;--dl:1.5s;--s:1rem;--mx:54%;--my:calc(100% - 32px)"><span class="chip">🧠 AI Tools</span></span>
 </div>
   <div class="container">
     <h2 class="text-center display-6 fw-bold mb-2">Support &amp; Guidance: aap akeli nahi hain</h2>
@@ -379,17 +387,17 @@
 </section>
 
 <!-- FINAL CTA -->
-<section class="py-5 text-white has-float" style="background:linear-gradient(135deg,var(--charcoal),var(--primary-pink));">
+<section class="py-5 text-white has-float" style="--pt:62px;--pb:62px;background:linear-gradient(135deg,var(--charcoal),var(--primary-pink));">
 <div class="floaters" aria-hidden="true">
-  <span class="fl" style="--x:3%;--y:8%;--d:6s;--dl:0s;--s:2.2rem">🎀</span>
-  <span class="fl" style="--x:92%;--y:6%;--d:7s;--dl:1s;--s:2.2rem">🎀</span>
-  <span class="fl hide-m" style="--x:5%;--y:88%;--d:8s;--dl:2s;--s:1.8rem">🎀</span>
-  <span class="fl" style="--x:93%;--y:86%;--d:6.5s;--dl:0.5s;--s:2rem">🎀</span>
-  <span class="fl hide-m" style="--x:10%;--y:40%;--d:7s;--dl:0s;--s:1rem"><span class="chip">🎨 Canva</span></span>
-  <span class="fl hide-m" style="--x:80%;--y:44%;--d:8s;--dl:1.2s;--s:1rem"><span class="chip">💻 Web Design</span></span>
-  <span class="fl hide-m" style="--x:18%;--y:92%;--d:9s;--dl:0.6s;--s:1rem"><span class="chip">🎬 Editing</span></span>
-  <span class="fl hide-m" style="--x:70%;--y:94%;--d:7.5s;--dl:2s;--s:1rem"><span class="chip">🖌️ Graphics</span></span>
-  <span class="fl" style="--x:50%;--y:3%;--d:5s;--dl:0s;--s:1.5rem">✨</span>
+  <span class="fl" style="--x:3%;--y:8%;--d:6s;--dl:0s;--s:2.2rem;--mx:41%;--my:8px">🎀</span>
+  <span class="fl" style="--x:92%;--y:6%;--d:7s;--dl:1s;--s:2.2rem;--mx:86%;--my:8px">🎀</span>
+  <span class="fl" style="--x:5%;--y:88%;--d:8s;--dl:2s;--s:1.8rem;--mx:41%;--my:calc(100% - 46px)">🎀</span>
+  <span class="fl" style="--x:93%;--y:86%;--d:6.5s;--dl:0.5s;--s:2rem;--mx:86%;--my:calc(100% - 46px)">🎀</span>
+  <span class="fl" style="--x:10%;--y:40%;--d:7s;--dl:0s;--s:1rem;--mx:3%;--my:8px"><span class="chip">🎨 Canva</span></span>
+  <span class="fl" style="--x:80%;--y:44%;--d:8s;--dl:1.2s;--s:1rem;--mx:54%;--my:22px"><span class="chip">💻 Web Design</span></span>
+  <span class="fl" style="--x:18%;--y:92%;--d:9s;--dl:0.6s;--s:1rem;--mx:3%;--my:calc(100% - 46px)"><span class="chip">🎬 Editing</span></span>
+  <span class="fl" style="--x:70%;--y:94%;--d:7.5s;--dl:2s;--s:1rem;--mx:54%;--my:calc(100% - 32px)"><span class="chip">🖌️ Graphics</span></span>
+  <span class="fl hide-m" style="--x:50%;--y:3%;--d:5s;--dl:0s;--s:1.5rem">✨</span>
 </div>
   <div class="container text-center">
     <h2 class="display-4 fw-bold mb-3">Ready to Transform Your Life?</h2>
